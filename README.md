@@ -21,6 +21,23 @@
 - **Back-to-Top Button:** A floating action button appears dynamically after the user scrolls down 400 pixels, allowing for quick navigation back to the hero section.
 
 <!-- instalador -->
+
+<!-- demo -->
+## Así se ve
+
+<p align="center"><img src="docs/media/demo.gif" alt="Recorrido por el sitio" width="720"></p>
+
+| Inicio | Sobre mí |
+|---|---|
+| <img src="docs/media/01-inicio.png" alt="Portada"> | <img src="docs/media/02-sobre-mi.png" alt="Sobre mí"> |
+| **Habilidades** | **Proyectos** (con filtros) |
+| <img src="docs/media/03-habilidades.png" alt="Habilidades"> | <img src="docs/media/04-proyectos.png" alt="Proyectos"> |
+
+**Experiencia:** <img src="docs/media/05-experiencia.png" alt="Experiencia" width="720">
+
+El botón **ES/EN** cambia el idioma de todo el sitio y los filtros de proyectos separan datos, IA y web/juegos.
+<!-- /demo -->
+
 ## Instalación en una PC nueva (sin Claude ni nada previo)
 
 1. Descarga el repositorio (`Code` → `Download ZIP`, descomprime) o clónalo con `git clone`.
